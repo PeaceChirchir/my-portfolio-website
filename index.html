@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peace  Chirchir | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+ 
+</head>
+
+<body>
+  <!-- Header & Navigation -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">PEACE <span>CHIRCHIR</span></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+       <li><a href="#about-me">About Me</a></li>
+       <li><a href="#my-skills">My Skills</a></li>
+       <li><a href="#my-projects">Projects</a></li>
+       <li><a href="#contact-information">Contact</a></li>
+      </ul>
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="section home-section">
+    <div class="intro">
+      <img src="images/peace.jpg" alt="Peace Chirchir" class="profile-img" />
+      <div class="intro-text">
+        <h2>Hello, I’m <span>Peace Chirchir</span></h2>
+        <p class="career">
+          A passionate Industrial Engineering and Technology professional exploring programming and design.
+        </p>
+        <p>
+          I am currently a Mechanical Engineering trainer pursuing a Master of Science in Industrial Engineering and Management.
+          I love programming and exploring fields that blend creativity, logic, and innovation. My goal is to build efficient systems
+          and solutions that make a positive impact in industry and technology.
+        </p>
+       <a href="#my-projects"> <button  class="btn hire-btn">view my work</button></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me -->
+  <section id="about-me" class="section about-section">
+    <h2>About Me</h2>
+    <div class="about-container">
+      <div class="about-text">
+        <p>
+          I am Peace Jepkoech Chirchir, a passionate and goal-oriented engineer pursuing a Master of Science in Industrial
+          Engineering and Technology. With a strong foundation in Mechanical Engineering and hands-on experience as a trainer at
+          Wanga Technical Vocational College, I am dedicated to advancing industrial systems through innovation and efficiency.
+        </p>
+        <p>
+          Alongside my engineering studies, I am developing my programming skills, exploring the intersection between technology and
+          engineering processes. I enjoy continuous learning and applying modern techniques to solve real-world challenges.
+        </p>
+      </div>
+      <div class="about-aspiration">
+        <h3>My Aspirations</h3>
+        <p>
+          My long-term aspiration is to become a technical leader and educator who bridges the gap between industrial engineering,
+          technology, and applied research for sustainable development.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="my-skills" class="section skills-section">
+    <h2>My Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>Engineering & Technical</h3>
+        <p>Industrial process optimization, production planning, CAD interpretation, quality control.</p>
+      </div>
+      <div class="skill-card">
+        <h3>Programming & Technology</h3>
+        <p>Python, HTML, CSS, JavaScript, MS Excel (Advanced), MATLAB, AutoCAD basics.</p>
+      </div>
+      <div class="skill-card">
+        <h3>Project Management</h3>
+        <p>Industrial organization, maintenance planning, team coordination, technical documentation.</p>
+      </div>
+      <div class="skill-card">
+        <h3>Creative & Analytical</h3>
+        <p>Problem-solving, design thinking, and creative technical communication.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="my-projects" class="section projects-section">
+    <h2>My Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>Engineering Drawing & Design Resource</h3>
+        <p>Created 10-week teaching materials integrating design and practical applications.</p>
+      </div>
+      <div class="project-card">
+        <h3>Industrial Organization & Management Plan</h3>
+        <p>Developed lesson outlines focusing on production systems and quality improvement.</p>
+      </div>
+      <div class="project-card">
+        <h3>Python Programming Exercises</h3>
+        <p>Designed beginner programs for factorials, number generation, and OOP demos.</p>
+      </div>
+      <div class="project-card">
+        <h3>Personal Web Portfolio</h3>
+        <p>Built this HTML & CSS website showcasing my engineering and programming skills.</p>
+      </div>
+      <div class="project-card">
+        <h3>Creative Visualization</h3>
+        <p>Produced artistic visual and poetic descriptions combining engineering and art.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact-information" class="section contact-section">
+    <h2>Contact Information</h2>
+    <p><strong>Phone:</strong> 0724361999 / 0715481790</p>
+    <p><strong>Email:</strong> <a href="mailto:peacepisoh@gmail.com">peacepisoh@gmail.com</a></p>
+    <p><strong>Location:</strong> Kakamega</p>
+
+    <form class="contact-form">
+      <fieldset>
+        <legend>Reach Out</legend>
+        <label for="fname">First Name:</label>
+        <input type="text" id="fname" name="fname" placeholder="peace" required />
+
+        <label for="lname">Last Name:</label>
+        <input type="text" id="lname" name="lname" placeholder="chirchir" required />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="example@gmail.com" required />
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" placeholder="Type your message here..." required></textarea>
+
+        <button type="submit" class=" send-btn">Send</button>
+      </fieldset>
+    </form>
+
+    <div class="social-links">
+      <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="mailto:peacepisoh@gmail.com"><i class="fas fa-envelope"></i></a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Peace Chirchir | Designed with ❤️ using HTML & CSS</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("active");
+    }
+  </script>
+</body>
+</html>
